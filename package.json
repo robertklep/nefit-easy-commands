@@ -1,6 +1,6 @@
 {
   "name": "nefit-easy-commands",
-  "version": "3.0.5",
+  "version": "4.0.0",
   "description": "Nefit Easy™ commands library",
   "main": "index.js",
   "repository": {
@@ -13,12 +13,15 @@
     "url": "https://github.com/robertklep/nefit-easy-commands/issues"
   },
   "engines": {
-    "node": ">=4"
+    "node": ">=22.13.0"
   },
   "homepage": "https://github.com/robertklep/nefit-easy-commands#readme",
   "dependencies": {
-    "bluebird": "^3.5.1",
-    "nefit-easy-core": "^4.0.1",
-    "require-all": "^2.2.0"
+    "bluebird": "^3.7.2",
+    "nefit-easy-core": "^5.0.0",
+    "require-all": "^3.0.0"
+  },
+  "scripts": {
+    "test": "node --test"
   }
 }

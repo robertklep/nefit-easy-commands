@@ -8,6 +8,8 @@ Use this library in moderation: don't flood the backend with new connections mad
 
 ## Installation
 
+Requires Node.js 22.13.0 or later.
+
 ```
 $ npm i nefit-easy-commands
 ```
